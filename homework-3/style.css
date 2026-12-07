@@ -1,0 +1,15 @@
+body {
+  color: black;
+  background-color: white;
+}
+
+.report {
+  margin: 8px;
+}
+
+.summary-card,
+.result-item {
+  background-color: #eee;
+  border: 1px solid;
+  padding: 4px;
+}
